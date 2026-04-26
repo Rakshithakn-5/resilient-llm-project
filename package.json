@@ -1,0 +1,9 @@
+{
+  "name": "resilentllm-a-best-project",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "resilient-llm": "^1.7.4"
+  }
+}
